@@ -1,0 +1,18 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+crash.log
+
+# Ansible
+ansible/inventory.ini
+*.retry
+
+# Keys and secrets
+*.pem
+*.key
+techfest_key*
+.env
